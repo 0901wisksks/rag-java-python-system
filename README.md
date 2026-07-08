@@ -706,7 +706,3 @@ POST /ask
 - 文档分类和标签管理
 
 
-java-backend/target/
-```
-
-注意：`.venv`、`.env`、上传文件和本地知识库文件都不要上传到 GitHub。
