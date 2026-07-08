@@ -368,7 +368,7 @@ DEEPSEEK_API_KEY=你的DeepSeek API Key
 cd E:\rag-java-python-system\python-rag-service
 ```
 
-创建虚拟环境：
+创建虚拟环境（自己的python版本就行）：
 
 ```powershell
 py -3.13 -m venv .venv
