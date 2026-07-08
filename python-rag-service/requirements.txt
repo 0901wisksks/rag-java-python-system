@@ -1,0 +1,15 @@
+﻿fastapi
+uvicorn[standard]
+pydantic
+pypdf
+python-multipart
+sentence-transformers
+faiss-cpu
+openai
+python-dotenv
+rapidocr
+onnxruntime
+pymupdf
+python-docx
+numpy
+pillow
